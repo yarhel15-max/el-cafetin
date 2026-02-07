@@ -1,0 +1,168 @@
+body {
+  padding-top: 70px;
+  background-color: #FAF3E0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1C1C1C;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  color: #3E2723;
+  font-weight: bold;
+}
+
+p {
+  font-size: 1.05rem;
+}
+
+.bg-cafe {
+  background-color: #3E2723 !important;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+}
+
+.nav-link {
+  color: #FFFFFF !important;
+  margin-left: 10px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #C89B3C !important;
+  text-decoration: underline;
+}
+
+.hero {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1509042239860-f550ce710b93")
+    center / cover no-repeat;
+}
+
+.hero h1 {
+  color: #FFFFFF;
+}
+
+.hero p {
+  color: #FAF3E0;
+  font-size: 1.3rem;
+}
+
+.btn-caramelo {
+  background-color: #C89B3C;
+  color: #1C1C1C;
+  border: none;
+  padding: 10px 25px;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.btn-caramelo:hover {
+  background-color: #a67c2d;
+  color: #FFFFFF;
+  transform: scale(1.05);
+}
+
+.section-light {
+  background-color: #FAF3E0;
+  padding: 60px 0;
+}
+
+.section-dark {
+  background-color: #E6D3B1;
+  padding: 60px 0;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-title {
+  color: #3E2723;
+}
+
+.card-text {
+  font-size: 1.1rem;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+form label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #C89B3C;
+  box-shadow: 0 0 5px rgba(200,155,60,0.5);
+}
+
+iframe {
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+footer {
+  background-color: #1C1C1C;
+  color: #FFFFFF;
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+footer a {
+  color: #C89B3C;
+  margin: 0 5px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+  }
+
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+}

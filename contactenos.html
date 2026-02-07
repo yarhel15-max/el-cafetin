@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Contáctenos | El Cafetín Gourmet</title>
+
+<meta name="author" content="Yarhel Diaz Rivera - M00592610">
+<meta name="description" content="Contáctenos - El Cafetín Gourmet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="estilos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-cafe fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">☕ El Cafetín Gourmet</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="conocenos.html">Conócenos</a></li>
+        <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
+        <li class="nav-item"><a class="nav-link" href="fotos.html">Fotos</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contactenos.html">Contáctenos</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero" style="height: 45vh;">
+  <div class="container">
+    <h1 class="display-5 fw-bold">Contáctanos</h1>
+    <p class="lead">Estamos aquí para atenderte</p>
+  </div>
+</section>
+
+<section class="section-light">
+  <div class="container">
+    <div class="row g-5">
+
+      <div class="col-md-5">
+        <h2>Información</h2>
+        <p>Visítanos o escríbenos. Será un placer atenderte.</p>
+
+        <p><strong>📍 Dirección:</strong><br>
+        Universidad Interamericana de Puerto Rico<br>
+        Recinto de Aguadilla</p>
+
+        <p><strong>📞 Teléfono:</strong><br>
+        (787) 250-5500</p>
+
+        <p><strong>✉️ Email:</strong><br>
+        elcafetingourmet@gmail.com</p>
+      </div>
+
+      <div class="col-md-7">
+        <h2>Formulario de Contacto</h2>
+
+        <form onsubmit="return validarEmail()">
+          <div class="mb-3">
+            <label class="form-label">Nombre</label>
+            <input type="text" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Correo Electrónico</label>
+            <input type="email" id="email" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Asunto</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Comentario</label>
+            <textarea class="form-control" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-caramelo">
+            Enviar Mensaje
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section-dark">
+  <div class="container text-center">
+    <h2 class="mb-4">Nuestra Ubicación</h2>
+
+    <iframe 
+      src="https://www.google.com/maps?q=Universidad%20Interamericana%20Aguadilla&output=embed"
+      width="100%" 
+      height="350" 
+      loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+<footer class="text-center p-4">
+  <p>&copy; 2025 El Cafetín Gourmet</p>
+  <a href="http://www.inter.edu">Inter</a> |
+  <a href="http://www.aguadilla.inter.edu">Aguadilla</a> |
+  <a href="http://web.inter.edu">Web</a> |
+  <a href="http://www.elnuevodia.com">El Nuevo Día</a> |
+  <a href="http://cai.inter.edu">CAI</a>
+</footer>
+
+<script src="js/validacion.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
